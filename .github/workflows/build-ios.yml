@@ -13,7 +13,7 @@ permissions:
 jobs:
   build-ios:
     name: Kompilácia Ranč Fénix (iOS)
-    runs-on: macos-latest
+    runs-on: macos-15
 
     steps:
       - name: Stiahnuť zdrojový kód
